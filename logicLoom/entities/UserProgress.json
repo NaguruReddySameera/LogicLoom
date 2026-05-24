@@ -1,0 +1,86 @@
+{
+  "name": "UserProgress",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string"
+    },
+    "problems_solved": {
+      "type": "number",
+      "default": 0
+    },
+    "easy_solved": {
+      "type": "number",
+      "default": 0
+    },
+    "medium_solved": {
+      "type": "number",
+      "default": 0
+    },
+    "hard_solved": {
+      "type": "number",
+      "default": 0
+    },
+    "total_points": {
+      "type": "number",
+      "default": 0
+    },
+    "current_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "max_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "last_solve_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "solved_problem_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "weekly_activity": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string"
+          },
+          "count": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "topic_stats": {
+      "type": "object",
+      "description": "Map of topic to count solved"
+    },
+    "github_link": {
+      "type": "string"
+    },
+    "linkedin_link": {
+      "type": "string"
+    },
+    "website_link": {
+      "type": "string"
+    },
+    "profile_photo": {
+      "type": "string"
+    },
+    "completed_lessons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "user_email"
+  ]
+}

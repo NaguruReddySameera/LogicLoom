@@ -1,0 +1,49 @@
+{
+  "name": "Discussion",
+  "type": "object",
+  "properties": {
+    "problem_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "author_name": {
+      "type": "string"
+    },
+    "author_email": {
+      "type": "string"
+    },
+    "upvotes": {
+      "type": "number",
+      "default": 0
+    },
+    "upvoted_by": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reply_count": {
+      "type": "number",
+      "default": 0
+    },
+    "parent_id": {
+      "type": "string",
+      "description": "If this is a reply, reference to parent discussion"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "problem_id",
+    "content"
+  ]
+}

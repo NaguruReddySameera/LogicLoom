@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --border: 0 0% 89.8%;
+  }
+
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+  }
+
+  *{
+    @apply border-border;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
+
+  html,
+  body,
+  #root{
+    width:100%;
+    min-height:100vh;
+  }
+
+  body{
+    @apply bg-background text-foreground;
+    font-family:Arial,sans-serif;
+  }
+}
+
+@layer components {
+
+  .login-page{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#eef1f5;
+    padding:20px;
+  }
+
+  .login-card{
+    width:100%;
+    max-width:380px;
+    background:white;
+    padding:32px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+  }
+
+  .login-title{
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:5px;
+  }
+
+  .login-subtitle{
+    font-size:14px;
+    color:gray;
+    margin-bottom:25px;
+  }
+
+  .divider{
+    display:flex;
+    align-items:center;
+    margin:20px 0;
+    font-size:12px;
+    color:#9ca3af;
+  }
+
+  .divider::before,
+  .divider::after{
+    content:"";
+    flex:1;
+    border-top:1px solid #d1d5db;
+  }
+
+  .divider span{
+    padding:0 10px;
+  }
+
+  .input-group{
+    margin-bottom:16px;
+  }
+
+  .input-label{
+    display:block;
+    margin-bottom:8px;
+    font-size:14px;
+  }
+
+  .input-box{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #d1d5db;
+    background:#edf2f7;
+    outline:none;
+  }
+
+  .input-box:focus{
+    border-color:black;
+    background:white;
+  }
+
+  .password-wrapper{
+    position:relative;
+  }
+
+  .show-btn{
+    position:absolute;
+    right:12px;
+    top:58%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    color:gray;
+    font-size:12px;
+  }
+
+  .signin-btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:black;
+    color:white;
+    margin-top:15px;
+    cursor:pointer;
+  }
+
+  .signin-btn:hover{
+    background:#333;
+  }
+
+  .register-text{
+    text-align:center;
+    margin-top:25px;
+    color:gray;
+    font-size:14px;
+  }
+
+  .register-link{
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+  }
+}

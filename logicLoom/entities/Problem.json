@@ -1,0 +1,125 @@
+{
+  "name": "Problem",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Problem title"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "Easy",
+        "Medium",
+        "Hard"
+      ],
+      "description": "Difficulty level"
+    },
+    "topic": {
+      "type": "string",
+      "description": "Primary topic category"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tags including companies"
+    },
+    "companies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Companies that ask this problem"
+    },
+    "description": {
+      "type": "string",
+      "description": "Full problem description in markdown"
+    },
+    "input_format": {
+      "type": "string"
+    },
+    "output_format": {
+      "type": "string"
+    },
+    "example_input": {
+      "type": "string"
+    },
+    "example_output": {
+      "type": "string"
+    },
+    "explanation": {
+      "type": "string"
+    },
+    "constraints": {
+      "type": "string"
+    },
+    "hints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "editorial": {
+      "type": "string",
+      "description": "Editorial solution explanation"
+    },
+    "starter_code": {
+      "type": "object",
+      "properties": {
+        "java": {
+          "type": "string"
+        },
+        "python": {
+          "type": "string"
+        },
+        "c": {
+          "type": "string"
+        },
+        "cpp": {
+          "type": "string"
+        },
+        "javascript": {
+          "type": "string"
+        }
+      }
+    },
+    "test_cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "expected_output": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "solve_count": {
+      "type": "number",
+      "default": 0
+    },
+    "acceptance_rate": {
+      "type": "number",
+      "default": 0
+    },
+    "is_daily": {
+      "type": "boolean",
+      "default": false
+    },
+    "daily_date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "title",
+    "difficulty",
+    "topic",
+    "description"
+  ]
+}

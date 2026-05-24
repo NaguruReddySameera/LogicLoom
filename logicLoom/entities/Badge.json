@@ -1,0 +1,37 @@
+{
+  "name": "Badge",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "criteria_type": {
+      "type": "string",
+      "enum": [
+        "problems_solved",
+        "streak",
+        "topic_mastery",
+        "contest_win"
+      ]
+    },
+    "criteria_value": {
+      "type": "number"
+    },
+    "criteria_topic": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "description"
+  ]
+}

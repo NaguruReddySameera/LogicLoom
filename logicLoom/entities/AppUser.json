@@ -1,0 +1,45 @@
+{
+  "name": "AppUser",
+  "description": "Application accounts (email/password or Google). Stored in MongoDB collection app_users — not served by /api/entities/*.",
+  "type": "object",
+  "properties": {
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Normalized lowercase email; unique"
+    },
+    "passwordHash": {
+      "type": "string",
+      "description": "bcrypt hash; omitted for Google-only accounts"
+    },
+    "full_name": {
+      "type": "string"
+    },
+    "mobile": {
+      "type": "string",
+      "default": ""
+    },
+    "gender": {
+      "type": "string",
+      "enum": ["", "male", "female", "other", "prefer_not_to_say"],
+      "default": ""
+    },
+    "googleId": {
+      "type": "string",
+      "description": "Google subject (sub); present only for linked Google sign-in"
+    },
+    "picture": {
+      "type": "string",
+      "description": "Profile image URL from Google when available"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": ["email", "full_name", "created_at", "updated_at"]
+}
